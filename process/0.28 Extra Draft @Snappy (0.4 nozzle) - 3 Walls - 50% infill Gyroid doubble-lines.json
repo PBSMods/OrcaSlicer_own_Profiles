@@ -1,0 +1,20 @@
+{
+	"bottom_surface_pattern": "octagramspiral",
+	"fill_multiline": "2",
+	"from": "User",
+	"inherits": "0.28 Extra Draft @Snapmaker U1 (0.4 nozzle)",
+	"name": "0.28 Extra Draft @Snappy (0.4 nozzle) - 3 Walls - 50% infill Gyroid doubble-lines",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "0.28 Extra Draft @Snappy (0.4 nozzle) - 3 Walls - 50% infill Gyroid doubble-lines",
+	"sparse_infill_density": "50%",
+	"sparse_infill_pattern": "gyroid",
+	"top_shell_layers": "3",
+	"version": "2.4.0.20",
+	"wall_distribution_count": "3",
+	"wall_loops": "3"
+}

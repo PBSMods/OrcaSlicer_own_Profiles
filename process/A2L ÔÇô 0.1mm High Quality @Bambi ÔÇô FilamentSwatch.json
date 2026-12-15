@@ -1,0 +1,27 @@
+{
+	"bottom_color_penetration_layers": "2",
+	"bottom_shell_layers": "2",
+	"brim_type": "no_brim",
+	"filename_format": "{timestamp}_plate-{plate_number}–{plate_name}_{filament_type[initial_extruder]}_{int(total_weight*10) / 10.0}g_{print_time}_{input_filename}",
+	"from": "User",
+	"inherits": "0.08mm High Quality @BBL A2L",
+	"initial_layer_print_height": "0.1",
+	"layer_height": "0.1",
+	"name": "A2L – 0.1mm High Quality @Bambi – FilamentSwatch",
+	"prime_tower_width": "20",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_sequence": "by object",
+	"print_settings_id": "A2L – 0.1mm High Quality @Bambi – FilamentSwatch",
+	"sparse_infill_density": "99%",
+	"sparse_infill_pattern": "rectilinear",
+	"top_color_penetration_layers": "2",
+	"top_shell_layers": "2",
+	"top_shell_thickness": "0",
+	"version": "2.8.0.16",
+	"wall_generator": "arachne"
+}

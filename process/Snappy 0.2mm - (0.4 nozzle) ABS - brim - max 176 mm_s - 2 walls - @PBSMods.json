@@ -1,0 +1,17 @@
+{
+	"brim_type": "outer_only",
+	"brim_width": "8",
+	"from": "User",
+	"inherits": "Snappy 0.2mm - (0.4 nozzle) general - 2 walls - @PBSMods",
+	"name": "Snappy 0.2mm - (0.4 nozzle) ABS - brim - max 176 mm_s - 2 walls - @PBSMods",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "Snappy 0.2mm - (0.4 nozzle) ABS - brim - max 176 mm_s - 2 walls - @PBSMods",
+	"skirt_height": "50",
+	"skirt_loops": "2",
+	"version": "0.0.0.0"
+}
