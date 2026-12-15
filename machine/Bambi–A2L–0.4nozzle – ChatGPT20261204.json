@@ -1,0 +1,16 @@
+{
+	"from": "User",
+	"inherits": "Bambu Lab A2L 0.4 nozzle",
+	"max_layer_height": [
+		"0.3"
+	],
+	"name": "Bambi–A2L–0.4nozzle – ChatGPT20261204",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Bambi–A2L–0.4nozzle – ChatGPT20261204",
+	"version": "2.8.0.16"
+}

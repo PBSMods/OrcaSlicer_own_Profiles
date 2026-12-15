@@ -1,0 +1,21 @@
+{
+	"fan_max_speed": [
+		"100"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"Elegoo PLA Matte – adjusted bridge @Snappy"
+	],
+	"from": "User",
+	"inherits": "Elegoo PLA Matte @System",
+	"name": "Elegoo PLA Matte – adjusted bridge @Snappy",
+	"nozzle_temperature": [
+		"222"
+	],
+	"nozzle_temperature_initial_layer": [
+		"222"
+	],
+	"version": "2.4.0.26"
+}

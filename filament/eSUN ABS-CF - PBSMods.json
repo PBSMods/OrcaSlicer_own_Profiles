@@ -1,0 +1,74 @@
+{
+	"compatible_printers": [
+		"Snappy - (0.4 nozzle hardened) general - @PBSMods",
+		"Snappy - ABS-CF (0.4 nozzle hardened) moreBed - PBSMods"
+	],
+	"compatible_prints": [
+		"Snappy 0.2mm - (0.4 nozzle) general - 2 walls - @PBSMods",
+		"U1 ABS-CF 0.2mm  (0.4 nozzle) - 2 walls - PBSMods"
+	],
+	"eng_plate_temp_initial_layer": [
+		"100"
+	],
+	"fan_max_speed": [
+		"0"
+	],
+	"fan_min_speed": [
+		"0"
+	],
+	"filament_cost": [
+		"22.5"
+	],
+	"filament_density": [
+		"1.06"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_notes": [
+		"Für den Snapmaker U1 (https://www.google.com/search?kgmid=%2Fg%2F11zxmdtb4k&q=Snapmaker+U1) mit eSUN ABS-CF (bei maximal 100 °C Betttemperatur) solltest du im originalen OrcaSlicer einen kontrollierten, mittelhohen Geschwindigkeitsbereich wählen. Obwohl der Snapmaker U1 mechanisch sehr schnell ist, empfiehlt eSUN für ABS-CF maximal 200 mm/s für eine optimale Layer-Haftung und saubere Oberflächen. [1] (https://www.esun3d.com/eabs-cf-product), [2] (https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:241904844178061074&ibp=oshop)\n\n1. Basis- & Filament-Limits (Wichtig vorab!)\n\nIm OrcaSlicer begrenzt der maximale Volumenstrom im Filament-Profil alle untenstehenden Geschwindigkeiten automatisch.\n• Düsentemperatur: 265 °C (erste Schicht 270 °C für maximale Haftung auf der 100 °C Platte; eSUN-Bereich: 240–270 °C).\n• Maximaler Volumenstrom (Max volumetric speed): 14 bis 16 mm³/s (bei 0,4 mm gehärteter Stahldüse; verhindert Unterextrusion durch die Kohlefasern).\n• Bauteilkühlung (Lüfter): 0 % für den gesamten Druck (eSUN-Empfehlung; nur bei extremen Überhängen maximal 10–15 % aktivieren).\n• Rückzug (Retraction): 0,8 bis 1,0 mm bei 35–40 mm/s (für den Direct-Drive-Extruder des U1 im Original-OrcaSlicer). [1] (https://www.esun3d.com/eabs-cf-product), [2] (https://www.youtube.com/watch?v=JUp152MU_90&t=13)\n\n2. Alle Geschwindigkeits-Einstellungen im OrcaSlicer (Tab: Geschwindigkeit / Speed)\n\nHier sind alle Parameter aus dem Geschwindigkeits-Tab im Original-OrcaSlicer, abgestimmt auf deinen ersten Druck mit eSUN ABS-CF:\n\nErste Schicht (Initial layer speed)\n\nLangsame Geschwindigkeiten sorgen dafür, dass das ABS-CF bei 100 °C perfekt in die PEI-Textur gedrückt wird.\n• Erste Schicht (Initial layer): 30 mm/s\n• Füllung der ersten Schicht (Initial layer infill): 45 mm/s\n• Anzahl langsamer Schichten (Number of slow layers): 3 (lässt die ersten drei Schichten sanft hochfahren, um Warping zu verhindern).\n\nAndere Schichten (Other layers speed)\n\nKonstante Geschwindigkeiten vermeiden unschöne Glanzunterschiede (VFA/Banding) auf der matten Carbon-Oberfläche.\n• Äussere Wand (Outer wall): 80 – 100 mm/s (liefert ein sehr gleichmässiges, mattes Finish ohne Vibrationen).\n• Innere Wand (Inner wall): 140 – 160 mm/s\n• Kleine Perimeter (Small perimeters): 50 % (oder 40 mm/s).\n• Schwellenwert für kleine Perimeter (Small perimeters threshold): 0 mm (Standard belassen).\n• Spärliche Füllung (Sparse infill): 180 mm/s (bleibt unter dem 200 mm/s Limit von eSUN).\n• Interne massive Füllung (Internal solid infill): 150 mm/s\n• Obere Oberfläche (Top surface): 80 mm/s\n• Lückenfüllung (Gap infill): 100 mm/s\n• Stützstruktur (Support): 120 mm/s\n• Stützstruktur-Schnittstelle (Support interface): 60 mm/s [1] (https://www.esun3d.com/eabs-cf-product)\n\nÜberhänge & Brücken (Overhang & Bridge speed)\n\nDa der Lüfter aus bleibt, müssen Überhänge langsam gedruckt werden, damit sie nicht durchhängen.\n• Überhänge verlangsamen (Slow down for overhangs): Aktiviert (Haken setzen)\n• 10 % – 25 % Überhang: 50 mm/s\n• 25 % – 50 % Überhang: 30 mm/s\n• 50 % – 75 % Überhang: 15 mm/s\n• 75 % – 100 % Überhang: 10 mm/s\n• Brücken (Bridge): 25 – 30 mm/s (externe Brücken) / 100 % (interne Brücken).\n\nLeerfahrten (Travel speed)\n\n• Leerfahrt (Travel): 350 – 400 mm/s (der Snapmaker U1 schafft bis zu 500 mm/s; 400 mm/s schont die Mechanik und verhindert Fädenziehen). [1] (https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:241904844178061074&ibp=oshop)\n\nBeschleunigung (Acceleration)\n\nModerate Beschleunigungen verhindern Ghosting (Ringing) und lösen das Bauteil nicht durch ruckartige Bewegungen von der Platte.\n• Normaler Druck (Normal printing): 5000 mm/s²\n• Äussere Wand (Outer wall): 2500 – 3000 mm/s²\n• Innere Wand (Inner wall): 4000 mm/s²\n• Erste Schicht (Initial layer): 1500 mm/s²\n• Obere Oberfläche (Top surface): 2500 mm/s²\n• Spärliche Füllung (Sparse infill): 6000 mm/s²\n• Leerfahrt (Travel): 6000 – 8000 mm/s²\n\nRuck-Begrenzung (Jerk – falls aktiviert)\n\n• Standard / Äussere Wand / Erste Schicht: 7 – 9 mm/s (oder deaktiviert lassen, damit Klipper im U1 das Input Shaping allein steuert).\n\nWichtiger Hinweis zum Original-OrcaSlicer & Snapmaker U1\n\n• Gehärtete Düse prüfen: Stelle sicher, dass in dem von dir gewählten Toolhead des Snapmaker U1 eine gehärtete Stahldüse verbaut ist (die Standard-Messingdüsen nutzen sich durch eSUN ABS-CF extrem schnell ab). [1] (https://www.youtube.com/watch?v=vJLhDCcw4c0), [2] (https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:241904844178061074&ibp=oshop)\n• Bauraum-Abdeckung: Falls du das Top Cover Bundle für deinen Snapmaker U1 besitzt, schliesse den Drucker komplett und heize das Bett 10 Minuten vor, um Zugluft zu vermeiden. [1] (https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:4905995527876384814&ibp=oshop)\n\n"
+	],
+	"filament_retraction_length": [
+		"1"
+	],
+	"filament_retraction_speed": [
+		"37"
+	],
+	"filament_settings_id": [
+		"eSUN ABS-CF - PBSMods"
+	],
+	"filament_type": [
+		"ABS-CF"
+	],
+	"filament_vendor": [
+		"eSUN"
+	],
+	"from": "User",
+	"hot_plate_temp_initial_layer": [
+		"100"
+	],
+	"inherits": "Generic ABS @System",
+	"name": "eSUN ABS-CF - PBSMods",
+	"nozzle_temperature": [
+		"264"
+	],
+	"nozzle_temperature_initial_layer": [
+		"270"
+	],
+	"nozzle_temperature_range_high": [
+		"260"
+	],
+	"reduce_fan_stop_start_freq": [
+		"0"
+	],
+	"slow_down_for_layer_cooling": [
+		"0"
+	],
+	"slow_down_min_speed": [
+		"8"
+	],
+	"textured_plate_temp_initial_layer": [
+		"100"
+	],
+	"version": "2.4.0.26"
+}

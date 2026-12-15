@@ -1,0 +1,27 @@
+{
+	"bbl_use_printhost": "1",
+	"bed_temperature_formula": "by_first_filament",
+	"from": "User",
+	"inherits": "Bambu Lab A2L 0.4 nozzle",
+	"max_layer_height": [
+		"0.32"
+	],
+	"name": "Bambi A2L 0.4 nozzle – maxLayer_0.32–zHop_0.6",
+	"nozzle_type": [
+		"stainless_steel"
+	],
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_notes": "General:\nbbl_use_printhost – true\nscan_first_layer – true\ntime_cost – 10/h\n\nMultimaterial:\nbed_temperature_formula – first–Filament\n\nExtruder:\nincrase maxLayer from 0.28 to 0.32 mm\nincrase zHop from 0.4 to 0.6 mm\nnozzle_type[0] – stainless",
+	"printer_settings_id": "Bambi A2L 0.4 nozzle – maxLayer_0.32–zHop_0.6",
+	"scan_first_layer": "1",
+	"time_cost": "10",
+	"version": "2.8.0.16",
+	"z_hop": [
+		"0.6"
+	]
+}

@@ -1,0 +1,78 @@
+{
+	"compatible_printers": [
+		"Snappy - (0.4 nozzle hardened) general - @PBSMods"
+	],
+	"cool_plate_temp": [
+		"58"
+	],
+	"cool_plate_temp_initial_layer": [
+		"58"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"filament_density": [
+		"1.32"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_settings_id": [
+		"eSUN PETG – Matte – @Snappy"
+	],
+	"filament_type": [
+		"PETG Matte"
+	],
+	"filament_vendor": [
+		"eSUN"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"68"
+	],
+	"hot_plate_temp_initial_layer": [
+		"68"
+	],
+	"inherits": "Generic PETG @System",
+	"name": "eSUN PETG – Matte – @Snappy",
+	"nozzle_temperature": [
+		"248",
+		"255",
+		"255",
+		"255",
+		"255",
+		"255"
+	],
+	"nozzle_temperature_initial_layer": [
+		"253",
+		"255",
+		"255",
+		"255",
+		"255",
+		"255"
+	],
+	"supertack_plate_temp": [
+		"66"
+	],
+	"supertack_plate_temp_initial_layer": [
+		"66"
+	],
+	"textured_cool_plate_temp": [
+		"33"
+	],
+	"textured_cool_plate_temp_initial_layer": [
+		"33"
+	],
+	"textured_plate_temp": [
+		"69"
+	],
+	"textured_plate_temp_initial_layer": [
+		"69"
+	],
+	"version": "2.4.0.26"
+}

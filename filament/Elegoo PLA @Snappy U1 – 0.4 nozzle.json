@@ -1,0 +1,48 @@
+{
+	"compatible_printers": [
+		"Snapmaker U1 (0.4 nozzle hardened) moreBed multicolor - PBSMods"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"filament_density": [
+		"1.26"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_max_volumetric_speed": [
+		"12"
+	],
+	"filament_notes": [
+		"Elegoo PLA Yellow\n\nPhysical Performance\nDensity\t\t\t1.26 g/cm³\nMelt mass-flow rate\t\t8.1 g/10 min\nHeat Distortion Temperature\t57°C\nGlass transition temperature\t60 °C\n\nRecommended Printing Parameters\nExtruder Temperature(°C)\t190-230℃\nBed Temperature(°C)\t\t35–65℃\nFan Speed(%)\t\t50-100%\nPrinting Speed(mm/s)\t＜300mm/s\n\nAuxiliary Printing Conditions\nHeated Bed\t\tRequired\nPrinting Recommendation\tDry at 50°C/>8h\nDrying\t\t\t—\n\n\n"
+	],
+	"filament_settings_id": [
+		"Elegoo PLA @Snappy U1 – 0.4 nozzle"
+	],
+	"from": "User",
+	"inherits": "Elegoo PLA @System",
+	"name": "Elegoo PLA @Snappy U1 – 0.4 nozzle",
+	"nozzle_temperature": [
+		"211"
+	],
+	"nozzle_temperature_initial_layer": [
+		"216"
+	],
+	"nozzle_temperature_range_high": [
+		"230"
+	],
+	"slow_down_min_speed": [
+		"10"
+	],
+	"temperature_vitrification": [
+		"62"
+	],
+	"textured_plate_temp": [
+		"65"
+	],
+	"textured_plate_temp_initial_layer": [
+		"65"
+	],
+	"version": "2.4.0.26"
+}

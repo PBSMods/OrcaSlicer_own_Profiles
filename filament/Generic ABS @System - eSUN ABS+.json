@@ -1,0 +1,103 @@
+{
+	"eng_plate_temp": [
+		"98"
+	],
+	"eng_plate_temp_initial_layer": [
+		"100"
+	],
+	"fan_max_speed": [
+		"50",
+		"80",
+		"80",
+		"80",
+		"80",
+		"80"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"filament_density": [
+		"1.06"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.989",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_max_volumetric_speed": [
+		"22",
+		"20",
+		"25",
+		"12",
+		"18",
+		"18"
+	],
+	"filament_settings_id": [
+		"Generic ABS @System - eSUN ABS+"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"98"
+	],
+	"hot_plate_temp_initial_layer": [
+		"100"
+	],
+	"inherits": "Generic ABS @System",
+	"name": "Generic ABS @System - eSUN ABS+",
+	"nozzle_temperature": [
+		"258",
+		"260",
+		"260",
+		"260",
+		"260",
+		"260"
+	],
+	"nozzle_temperature_initial_layer": [
+		"258",
+		"260",
+		"260",
+		"260",
+		"260",
+		"260"
+	],
+	"nozzle_temperature_range_high": [
+		"270",
+		"280",
+		"280",
+		"280",
+		"280",
+		"280"
+	],
+	"nozzle_temperature_range_low": [
+		"230",
+		"240",
+		"240",
+		"240",
+		"240",
+		"240"
+	],
+	"reduce_fan_stop_start_freq": [
+		"0"
+	],
+	"temperature_vitrification": [
+		"73"
+	],
+	"textured_plate_temp": [
+		"98"
+	],
+	"textured_plate_temp_initial_layer": [
+		"100"
+	],
+	"version": "2.4.0.26"
+}

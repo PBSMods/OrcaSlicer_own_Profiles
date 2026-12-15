@@ -1,0 +1,63 @@
+{
+	"additional_cooling_fan_speed": [
+		"33"
+	],
+	"compatible_printers": [
+		"Snapmaker U1 (0.4 nozzle)"
+	],
+	"filament_cost": [
+		"18.9"
+	],
+	"filament_density": [
+		"1.24"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"0.915"
+	],
+	"filament_max_volumetric_speed": [
+		"11.63"
+	],
+	"filament_retraction_length": [
+		"1.1"
+	],
+	"filament_settings_id": [
+		"Elegoo PLA-CF - PBSMods"
+	],
+	"filament_type": [
+		"PLA-CF"
+	],
+	"filament_z_hop": [
+		"0.6"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"62"
+	],
+	"hot_plate_temp_initial_layer": [
+		"62"
+	],
+	"inherits": "Elegoo PLA-CF @System",
+	"name": "Elegoo PLA-CF - PBSMods",
+	"nozzle_temperature": [
+		"223"
+	],
+	"nozzle_temperature_initial_layer": [
+		"223"
+	],
+	"nozzle_temperature_range_low": [
+		"210"
+	],
+	"pressure_advance": [
+		"0.026"
+	],
+	"slow_down_layer_time": [
+		"1"
+	],
+	"temperature_vitrification": [
+		"62"
+	],
+	"version": "2.4.0.3"
+}

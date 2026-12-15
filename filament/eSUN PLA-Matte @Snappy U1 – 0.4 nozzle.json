@@ -1,0 +1,48 @@
+{
+	"additional_cooling_fan_speed": [
+		"0"
+	],
+	"compatible_printers": [
+		"Snapmaker U1 (0.4 nozzle hardened) moreBed multicolor - PBSMods"
+	],
+	"fan_min_speed": [
+		"50"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"filament_density": [
+		"1.329"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_notes": [
+		"eSUN PLA Matte Tangerine\n\nPhysical Performance\nDensity\t\t\t1.329 g/cm³\nMelt mass-flow rate\t\t5.8 g/10 min\nHeat Distortion Temperature\t51°C\nGlass transition temperature\t–\n\nRecommended Printing Parameters\nExtruder Temperature(°C)\t190-230℃\nBed Temperature(°C)\t\t45–60℃\nFan Speed(%)\t\t50-100%\nPrinting Speed(mm/s)\t＜200mm/s\n\nAuxiliary Printing Conditions\nHeated Bed\t\tRequired\nPrinting Recommendation\t–\nDrying\t\t\t—\n\n\n"
+	],
+	"filament_settings_id": [
+		"eSUN PLA-Matte @Snappy U1 – 0.4 nozzle"
+	],
+	"from": "User",
+	"inherits": "eSUN PLA-Matte @System",
+	"name": "eSUN PLA-Matte @Snappy U1 – 0.4 nozzle",
+	"nozzle_temperature": [
+		"211"
+	],
+	"nozzle_temperature_initial_layer": [
+		"216"
+	],
+	"nozzle_temperature_range_high": [
+		"230"
+	],
+	"temperature_vitrification": [
+		"60"
+	],
+	"textured_plate_temp": [
+		"60"
+	],
+	"textured_plate_temp_initial_layer": [
+		"60"
+	],
+	"version": "2.4.0.26"
+}

@@ -1,0 +1,75 @@
+{
+	"additional_cooling_fan_speed": [
+		"35"
+	],
+	"compatible_printers": [
+		"Snapmaker U1 (0.4 nozzle)"
+	],
+	"cool_plate_temp": [
+		"0"
+	],
+	"cool_plate_temp_initial_layer": [
+		"0"
+	],
+	"enable_pressure_advance": [
+		"1"
+	],
+	"filament_cost": [
+		"14.9"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"0.93"
+	],
+	"filament_max_volumetric_speed": [
+		"9.29"
+	],
+	"filament_retraction_length": [
+		"0.54"
+	],
+	"filament_settings_id": [
+		"eSUN PETG Basic - PBSMods"
+	],
+	"filament_z_hop": [
+		"0.6"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"75"
+	],
+	"hot_plate_temp_initial_layer": [
+		"75"
+	],
+	"inherits": "eSUN PETG @System",
+	"name": "eSUN PETG Basic - PBSMods",
+	"nozzle_temperature": [
+		"236"
+	],
+	"nozzle_temperature_initial_layer": [
+		"236"
+	],
+	"pressure_advance": [
+		"0.018"
+	],
+	"supertack_plate_temp": [
+		"0"
+	],
+	"supertack_plate_temp_initial_layer": [
+		"0"
+	],
+	"textured_cool_plate_temp": [
+		"0"
+	],
+	"textured_cool_plate_temp_initial_layer": [
+		"0"
+	],
+	"textured_plate_temp": [
+		"75"
+	],
+	"textured_plate_temp_initial_layer": [
+		"75"
+	],
+	"version": "2.4.0.3"
+}

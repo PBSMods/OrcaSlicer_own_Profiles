@@ -1,0 +1,42 @@
+{
+	"compatible_printers": [
+		"Snappy - (0.4 nozzle hardened) general - @PBSMods"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_settings_id": [
+		"Generic PETG @Snappy"
+	],
+	"from": "User",
+	"inherits": "Generic PETG @System",
+	"name": "Generic PETG @Snappy",
+	"nozzle_temperature": [
+		"248",
+		"255",
+		"255",
+		"255",
+		"255",
+		"255"
+	],
+	"nozzle_temperature_initial_layer": [
+		"253",
+		"255",
+		"255",
+		"255",
+		"255",
+		"255"
+	],
+	"textured_plate_temp": [
+		"69"
+	],
+	"textured_plate_temp_initial_layer": [
+		"69"
+	],
+	"version": "2.4.0.26"
+}

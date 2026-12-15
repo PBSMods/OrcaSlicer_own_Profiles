@@ -1,0 +1,51 @@
+{
+	"additional_cooling_fan_speed": [
+		"0"
+	],
+	"compatible_printers": [
+		"Snapmaker U1 (0.4 nozzle hardened) moreBed multicolor - PBSMods"
+	],
+	"fan_min_speed": [
+		"50"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_max_volumetric_speed": [
+		"12"
+	],
+	"filament_notes": [
+		"eSUN PLA Basic Black\n\nPhysical Performance\nDensity\t\t\t1.24 g/cm³\nMelt mass-flow rate\t\t6.48 g/10 min\nHeat Distortion Temperature\t53.65°C\nGlass transition temperature\t–\n\nRecommended Printing Parameters\nExtruder Temperature(°C)\t210-230℃\nBed Temperature(°C)\t\t45–60℃\nFan Speed(%)\t\t50-100%\nPrinting Speed(mm/s)\t＜300mm/s\n\nAuxiliary Printing Conditions\nHeated Bed\t\tRequired\nPrinting Recommendation\t–\nDrying\t\t\t50°C/8–12h\n\n\n"
+	],
+	"filament_settings_id": [
+		"eSUN PLA-Basic @Snappy U1 – 0.4 nozzle"
+	],
+	"from": "User",
+	"inherits": "eSUN PLA-Basic @System",
+	"name": "eSUN PLA-Basic @Snappy U1 – 0.4 nozzle",
+	"nozzle_temperature": [
+		"216"
+	],
+	"nozzle_temperature_initial_layer": [
+		"221"
+	],
+	"nozzle_temperature_range_high": [
+		"230"
+	],
+	"nozzle_temperature_range_low": [
+		"210"
+	],
+	"temperature_vitrification": [
+		"62"
+	],
+	"textured_plate_temp": [
+		"60"
+	],
+	"textured_plate_temp_initial_layer": [
+		"60"
+	],
+	"version": "2.4.0.26"
+}

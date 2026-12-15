@@ -1,0 +1,63 @@
+{
+	"cool_plate_temp": [
+		"35"
+	],
+	"cool_plate_temp_initial_layer": [
+		"35"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"filament_density": [
+		"1.28"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.885",
+		"nil"
+	],
+	"filament_max_volumetric_speed": [
+		"13.86",
+		"6.8"
+	],
+	"filament_settings_id": [
+		"eSUN PET Basic Calibrated @Snappy"
+	],
+	"filament_vendor": [
+		"eSUN"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"90"
+	],
+	"hot_plate_temp_initial_layer": [
+		"90"
+	],
+	"inherits": "Snapmaker PET @U1",
+	"name": "eSUN PET Basic Calibrated @Snappy",
+	"nozzle_temperature": [
+		"253",
+		"280"
+	],
+	"nozzle_temperature_initial_layer": [
+		"258",
+		"280"
+	],
+	"pressure_advance": [
+		"0.007",
+		"0.022"
+	],
+	"temperature_vitrification": [
+		"75"
+	],
+	"textured_plate_temp": [
+		"80"
+	],
+	"textured_plate_temp_initial_layer": [
+		"80"
+	],
+	"version": "2.4.0.22"
+}

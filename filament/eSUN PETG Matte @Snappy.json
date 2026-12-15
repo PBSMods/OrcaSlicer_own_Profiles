@@ -1,0 +1,114 @@
+{
+	"compatible_printers": [
+		"Snapmaker U1 (0.2 nozzle)",
+		"Snapmaker U1 (0.4 nozzle hardened) moreBed - PBSMods",
+		"Snapmaker U1 (0.4 nozzle hardened) moreBed multicolor - PBSMods",
+		"Snapmaker U1 (0.4 nozzle)",
+		"Snapmaker U1 (0.4+0.6 nozzle)",
+		"Snapmaker U1 (0.6 nozzle)",
+		"Snapmaker U1 (0.8 nozzle)"
+	],
+	"cool_plate_temp": [
+		"0"
+	],
+	"cool_plate_temp_initial_layer": [
+		"0"
+	],
+	"enable_pressure_advance": [
+		"1"
+	],
+	"eng_plate_temp": [
+		"70"
+	],
+	"eng_plate_temp_initial_layer": [
+		"70"
+	],
+	"fan_cooling_layer_time": [
+		"30"
+	],
+	"fan_max_speed": [
+		"50"
+	],
+	"fan_min_speed": [
+		"25"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"filament_density": [
+		"1.35"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"0.97"
+	],
+	"filament_max_volumetric_speed": [
+		"14.18"
+	],
+	"filament_notes": [
+		"FR um 0.05 auf 0.97 erhöht, Temperatur um je 5°C erhöht"
+	],
+	"filament_settings_id": [
+		"eSUN PETG Matte @Snappy"
+	],
+	"filament_type": [
+		"PETG Matte"
+	],
+	"filament_z_hop": [
+		"0.6"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"70"
+	],
+	"hot_plate_temp_initial_layer": [
+		"70"
+	],
+	"inherits": "eSUN PETG @System",
+	"name": "eSUN PETG Matte @Snappy",
+	"nozzle_temperature": [
+		"253"
+	],
+	"nozzle_temperature_initial_layer": [
+		"257"
+	],
+	"nozzle_temperature_range_high": [
+		"260"
+	],
+	"nozzle_temperature_range_low": [
+		"240"
+	],
+	"overhang_fan_speed": [
+		"55"
+	],
+	"overhang_fan_threshold": [
+		"50%"
+	],
+	"pressure_advance": [
+		"0.016"
+	],
+	"slow_down_layer_time": [
+		"12"
+	],
+	"supertack_plate_temp": [
+		"60"
+	],
+	"supertack_plate_temp_initial_layer": [
+		"60"
+	],
+	"textured_cool_plate_temp": [
+		"35"
+	],
+	"textured_cool_plate_temp_initial_layer": [
+		"35"
+	],
+	"textured_plate_temp": [
+		"66"
+	],
+	"textured_plate_temp_initial_layer": [
+		"66"
+	],
+	"version": "2.4.0.26"
+}

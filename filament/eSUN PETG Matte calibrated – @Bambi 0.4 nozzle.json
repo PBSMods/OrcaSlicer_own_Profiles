@@ -1,0 +1,75 @@
+{
+	"enable_pressure_advance": [
+		"1"
+	],
+	"fan_min_speed": [
+		"25"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"filament_density": [
+		"1.35"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"0.92"
+	],
+	"filament_max_volumetric_speed": [
+		"14.18"
+	],
+	"filament_settings_id": [
+		"eSUN PETG Matte calibrated – @Bambi 0.4 nozzle"
+	],
+	"filament_type": [
+		"PETG Matte"
+	],
+	"filament_vendor": [
+		"eSUN"
+	],
+	"filament_z_hop_types": [
+		"nil"
+	],
+	"from": "User",
+	"inherits": "Bambu PETG Matte @BBL A2L 0.4 nozzle",
+	"name": "eSUN PETG Matte calibrated – @Bambi 0.4 nozzle",
+	"nozzle_temperature": [
+		"248"
+	],
+	"nozzle_temperature_initial_layer": [
+		"252"
+	],
+	"nozzle_temperature_range_high": [
+		"260"
+	],
+	"nozzle_temperature_range_low": [
+		"240"
+	],
+	"overhang_fan_threshold": [
+		"50%"
+	],
+	"pressure_advance": [
+		"0.016"
+	],
+	"supertack_plate_temp": [
+		"60"
+	],
+	"supertack_plate_temp_initial_layer": [
+		"60"
+	],
+	"textured_cool_plate_temp": [
+		"35"
+	],
+	"textured_cool_plate_temp_initial_layer": [
+		"35"
+	],
+	"textured_plate_temp": [
+		"66"
+	],
+	"textured_plate_temp_initial_layer": [
+		"66"
+	],
+	"version": "2.8.0.16"
+}

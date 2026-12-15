@@ -1,0 +1,42 @@
+{
+	"additional_cooling_fan_speed": [
+		"0"
+	],
+	"compatible_printers": [
+		"Snapmaker U1 (0.4 nozzle)"
+	],
+	"fan_max_speed": [
+		"50"
+	],
+	"fan_min_speed": [
+		"50"
+	],
+	"filament_cost": [
+		"22.5"
+	],
+	"filament_end_gcode": [
+		"; filament end gcode\n\n"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"eSUN PLA-Matte - PBSMods"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"60"
+	],
+	"hot_plate_temp_initial_layer": [
+		"60"
+	],
+	"inherits": "eSUN PLA-Matte @System",
+	"name": "eSUN PLA-Matte - PBSMods",
+	"nozzle_temperature": [
+		"210"
+	],
+	"nozzle_temperature_initial_layer": [
+		"210"
+	],
+	"version": "2.4.0.3"
+}

@@ -1,0 +1,18 @@
+{
+	"compatible_printers": [
+		"Bambu Lab A2L 0.4 nozzle"
+	],
+	"filament_cost": [
+		"22.5"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"SUNLU PETG @Bambi"
+	],
+	"from": "User",
+	"inherits": "SUNLU PETG @System",
+	"name": "SUNLU PETG @Bambi",
+	"version": "2.4.0.26"
+}

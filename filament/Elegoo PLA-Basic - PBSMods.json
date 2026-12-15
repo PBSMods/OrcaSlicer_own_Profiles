@@ -1,0 +1,51 @@
+{
+	"additional_cooling_fan_speed": [
+		"36"
+	],
+	"filament_cost": [
+		"15.9"
+	],
+	"filament_density": [
+		"1.26"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"0.945"
+	],
+	"filament_max_volumetric_speed": [
+		"17.5"
+	],
+	"filament_settings_id": [
+		"Elegoo PLA-Basic - PBSMods"
+	],
+	"filament_type": [
+		"PLA-Basic"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"62"
+	],
+	"hot_plate_temp_initial_layer": [
+		"62"
+	],
+	"inherits": "Elegoo PLA @System",
+	"name": "Elegoo PLA-Basic - PBSMods",
+	"nozzle_temperature": [
+		"222"
+	],
+	"nozzle_temperature_initial_layer": [
+		"222"
+	],
+	"nozzle_temperature_range_high": [
+		"230"
+	],
+	"pressure_advance": [
+		"0.029"
+	],
+	"temperature_vitrification": [
+		"62"
+	],
+	"version": "2.4.0.3"
+}

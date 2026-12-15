@@ -1,0 +1,90 @@
+{
+	"additional_cooling_fan_speed": [
+		"35"
+	],
+	"compatible_printers": [
+		"Snapmaker U1 (0.4 nozzle)"
+	],
+	"cool_plate_temp": [
+		"0"
+	],
+	"cool_plate_temp_initial_layer": [
+		"0"
+	],
+	"enable_pressure_advance": [
+		"1"
+	],
+	"fan_min_speed": [
+		"50"
+	],
+	"filament_cost": [
+		"22.5"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"0.935"
+	],
+	"filament_max_volumetric_speed": [
+		"12.99"
+	],
+	"filament_retraction_length": [
+		"0.5"
+	],
+	"filament_settings_id": [
+		"eSUN PLA-Basic  - PBSMods"
+	],
+	"filament_z_hop": [
+		"0.6"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"60"
+	],
+	"hot_plate_temp_initial_layer": [
+		"60"
+	],
+	"inherits": "eSUN PLA-Basic @System",
+	"name": "eSUN PLA-Basic  - PBSMods",
+	"nozzle_temperature": [
+		"224"
+	],
+	"nozzle_temperature_initial_layer": [
+		"224"
+	],
+	"nozzle_temperature_range_high": [
+		"230"
+	],
+	"nozzle_temperature_range_low": [
+		"210"
+	],
+	"pressure_advance": [
+		"0.017"
+	],
+	"slow_down_layer_time": [
+		"1"
+	],
+	"supertack_plate_temp": [
+		"0"
+	],
+	"supertack_plate_temp_initial_layer": [
+		"0"
+	],
+	"temperature_vitrification": [
+		"53"
+	],
+	"textured_cool_plate_temp": [
+		"0"
+	],
+	"textured_cool_plate_temp_initial_layer": [
+		"0"
+	],
+	"textured_plate_temp": [
+		"60"
+	],
+	"textured_plate_temp_initial_layer": [
+		"60"
+	],
+	"version": "2.4.0.3"
+}
