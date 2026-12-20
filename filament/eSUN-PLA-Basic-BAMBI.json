@@ -5,7 +5,7 @@
   "version": "2.4.0.23",
   "inherits": "ES PLA Basic",
   "filament_wipe": "nil,nil",
-  "filament_notes": "\"Kalibriert auf SNAPPY\\n\\nTDS-Stand 2026-12-15.\\nTrocknung: 50 C, 8-12 h.\\nHersteller: https://www.esun3d.com/pla-basic-product?language_url_market=en_US&language_url_store_code=en_US\\nNoch produziert/erhaeltlich: ja.\\nStartwerte unkalibriert,\\nKindprofile Bambi/Snappy fuer FR/PA/MVS/Temp-Abweichungen.\"",
+  "filament_notes": "\"Kalibriert auf SNAPPY\\n\\nTDS-Stand 2026-12-15.\\nTrocknung: 50 C, 8-12 h.\\nHersteller: https://www.esun3d.com/pla-basic-product?language_url_market=en_US&language_url_store_code=en_US\\nNoch produziert/erhaeltlich: ja.\\nKalibriert auf SNAPPY am 19./20.12.2026, FR am 20.12.2026.\\nBAMBI-Werte per Umrechnungstabelle aus den SNAPPY-Werten.\\nKindprofile Bambi/Snappy fuer FR/PA/MVS/Temp-Abweichungen.\"",
   "filament_z_hop": "nil,nil",
   "pressure_advance": "0.0327,0.02",
   "nozzle_temperature": "218,230",

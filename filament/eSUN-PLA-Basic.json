@@ -10,7 +10,7 @@
   "filament_type": "PLA",
   "filament_wipe": "nil,nil",
   "eng_plate_temp": "0",
-  "filament_notes": "\"TDS-Stand 2026-12-15.\\nTrocknung: 50 C, 8-12 h.\\nHersteller: https://www.esun3d.com/pla-basic-product?language_url_market=en_US&language_url_store_code=en_US\\nNoch produziert/erhaeltlich: ja.\\nStartwerte unkalibriert,\\nKindprofile Bambi/Snappy fuer FR/PA/MVS/Temp-Abweichungen.\"",
+  "filament_notes": "\"TDS-Stand 2026-12-15.\\nTrocknung: 50 C, 8-12 h.\\nHersteller: https://www.esun3d.com/pla-basic-product?language_url_market=en_US&language_url_store_code=en_US\\nNoch produziert/erhaeltlich: ja.\\nKalibriert auf SNAPPY am 19./20.12.2026, FR am 20.12.2026.\\nBAMBI-Werte per Umrechnungstabelle aus den SNAPPY-Werten.\\nKindprofile Bambi/Snappy fuer FR/PA/MVS/Temp-Abweichungen.\"",
   "filament_z_hop": "nil,nil",
   "hot_plate_temp": "60",
   "cool_plate_temp": "35",
