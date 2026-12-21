@@ -10,7 +10,7 @@
   "filament_type": "PET",
   "filament_wipe": "nil,nil",
   "eng_plate_temp": "0",
-  "filament_notes": "\"TDS-Stand 2026-12-15.\\nTrocknung: 60 C, >8 h.\\nHersteller: https://www.esun3d.com/basic-series \\nNoch produziert/erhaeltlich: gelistet.\\nTDS v2.0 Jul 2025; aelteres TDS 225-265\\nStartwerte unkalibriert, Kalibrierung am 20.12.2026\\nKindprofil Snappy fuer FR/PA/MVS/Temp-Abweichungen.\"",
+  "filament_notes": "\"TDS-Stand 2026-12-15.\\nTrocknung: 60 C, >8 h.\\nHersteller: https://www.esun3d.com/basic-series \\nNoch produziert/erhaeltlich: gelistet.\\nTDS v2.0 Jul 2025; aelteres TDS 225-265\\nStartwerte unkalibriert, Kalibrierung am 20.12.2026 bzw. 21.12.2026\\nKindprofil Snappy fuer FR/PA/MVS/Temp-Abweichungen.\"",
   "filament_z_hop": "nil,nil",
   "hot_plate_temp": "90",
   "cool_plate_temp": "0",
